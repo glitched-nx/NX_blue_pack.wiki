@@ -1,4 +1,4 @@
-![blue-wiki-wall_banner](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/.blue_pack_Wiki/main_pix/blue-wiki-wall_banner.png)
+![blue-wiki-wall_banner](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/wiki\pics\blue-pack_wiki_banner.png)
 
 <div align="center"> 
   <h2><a href="https://github.com/glitched-nx/blue_pack_NX"><font color="#003fff"><em>Willkommen im blue pack Wiki!</em></font></a></h2>
