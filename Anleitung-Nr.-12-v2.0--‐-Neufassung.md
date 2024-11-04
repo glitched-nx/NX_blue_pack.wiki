@@ -1,11 +1,5 @@
 ![blue-pack_wiki_banner](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/blue-pack_wiki_banner.png)
 
-<div style="text-align: center;">
-  <h1 style="color: #0055EE;"><strong><em>Anleitung Nr. 12 - Neufassung v2.0</em></strong></h2>
-  <p style="color: #0055FF;"><em>Upgrade/Wechsel von einem anderen/älteren CFW-Pack auf das blue pack NX - Firmware Download & Update</em></p>
-  <p style="color: #0055FF;"><em></em></p>
-</div>
-
 ---
 
 *Willkommen zur Neufassung unserer* ***Anleitung Nr. 12*** *gehen wir Schritt für Schritt mit dir durch, wie du das CFW-Setup, auf deiner Switch manuell auf das neueste* ***blue pack NX*** *upgraden kannst.* ***Anleitung Nr. 12 ist umfassender*** *als die bisherige und auf das aktuelle blue pack NX abgestimmt.*
@@ -125,6 +119,6 @@ Deine Switch läuft jetzt mit dem neuesten `blue pack NX` und der aktuellen `Fir
 
 *Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen, öffne die Systemeinstellungen. Scrolle ganz nach unten zu "Konsole" und wähle dann rechts "System-Update" aus.*
 
-### ![GitHub Release](https://img.shields.io/github/v/release/THZoria/NX_Firmware?style=flat-square&logoColor=%23000000&label=Aktuelle%20Systemversion:&labelColor=%23000000&color=%23000000)|![GitHub Release](https://img.shields.io/github/v/release/glitched-nx/atmosphere_blue?include_prereleases&style=flat-square&logoColor=%23000000&label=BLUE&labelColor=%23000000&color=%23000000) | E
+![GitHub Release](https://img.shields.io/github/v/release/THZoria/NX_Firmware?style=flat-square&logoColor=%23000000&label=Aktuelle%20Systemversion:&labelColor=%23000000&color=%23000000)|![GitHub Release](https://img.shields.io/github/v/release/glitched-nx/atmosphere_blue?include_prereleases&style=flat-square&logoColor=%23000000&label=BLUE&labelColor=%23000000&color=%23000000) | E
 
 
