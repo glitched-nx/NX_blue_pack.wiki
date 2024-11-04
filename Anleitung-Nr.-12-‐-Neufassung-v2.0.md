@@ -45,23 +45,11 @@
 
    ---
 
-<style>
-  /* Dark Mode Bild */
-  .lightmode { display: none; }
-  @media (prefers-color-scheme: dark) {
-    .darkmode { display: inline; }
-    .lightmode { display: none; }
-  }
-  /* Light Mode Bild */
-  @media (prefers-color-scheme: light) {
-    .darkmode { display: none; }
-    .lightmode { display: inline; }
-  }
-</style>
-
-<!-- Bilder für Light- und Darkmode -->
-<img src="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-1_light.png" class="lightmode" alt="Guide Bild Lightmode">
-<img src="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-1_dark.png" class="darkmode" alt="Guide Bild Darkmode">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-1_dark.png" class="darkmode" alt="Guide Bild Darkmode">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-1_light.png">
+  <img alt="Beschreibung" src="https://github.com/DEIN-REPO-PFAD/DEIN-BILD_light.png">
+</picture>
 
 ---
 
@@ -78,23 +66,11 @@
 
 ---
 
-<style>
-  /* Dark Mode Bild */
-  .lightmode { display: none; }
-  @media (prefers-color-scheme: dark) {
-    .darkmode { display: inline; }
-    .lightmode { display: none; }
-  }
-  /* Light Mode Bild */
-  @media (prefers-color-scheme: light) {
-    .darkmode { display: none; }
-    .lightmode { display: inline; }
-  }
-</style>
-
-<!-- Bilder für Light- und Darkmode -->
-<img src="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-2_light.png" class="lightmode" alt="Guide Bild Lightmode">
-<img src="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-2_dark.png" class="darkmode" alt="Guide Bild Darkmode">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-2_dark.png" class="darkmode" alt="Guide Bild Darkmode">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-2_light.png">
+  <img alt="Beschreibung" src="https://github.com/DEIN-REPO-PFAD/DEIN-BILD_light.png">
+</picture>
 
 ---
 
@@ -142,7 +118,7 @@
 ---
 
 <div style="text-align: center;">
-  <h2 style="color: #0088FF;"><strong><em>Glückwunsch!</em></strong></h2>
+  <h3 style="color: #0088FF;"><strong><em>Glückwunsch!</em></strong></h3>
 </div>
 
 Deine Switch läuft jetzt mit dem neuesten `blue pack NX` und der aktuellen `Firmware`.
@@ -150,4 +126,5 @@ Deine Switch läuft jetzt mit dem neuesten `blue pack NX` und der aktuellen `Fir
 *Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen, öffne die Systemeinstellungen. Scrolle ganz nach unten zu "Konsole" und wähle dann rechts "System-Update" aus.*
 
 ### ![GitHub Release](https://img.shields.io/github/v/release/THZoria/NX_Firmware?style=flat-square&logoColor=%23000000&label=Aktuelle%20Systemversion:&labelColor=%23000000&color=%23000000)|![GitHub Release](https://img.shields.io/github/v/release/glitched-nx/atmosphere_blue?include_prereleases&style=flat-square&logoColor=%23000000&label=BLUE&labelColor=%23000000&color=%23000000) | E
+
 
