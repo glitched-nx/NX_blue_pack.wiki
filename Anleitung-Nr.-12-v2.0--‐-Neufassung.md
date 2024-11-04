@@ -2,6 +2,8 @@
 
 ---
 
+### Anleitung Nr. 12
+
 *Willkommen zur Neufassung unserer* ***Anleitung Nr. 12*** *gehen wir Schritt für Schritt mit dir durch, wie du das CFW-Setup, auf deiner Switch manuell auf das neueste* ***blue pack NX*** *upgraden kannst.* ***Anleitung Nr. 12 ist umfassender*** *als die bisherige und auf das aktuelle blue pack NX abgestimmt.*
 
 *Zur vorbereitung der SD-Karte vor den Upgrade, erfährst du wie richtig von alten CFW-Daten bereinigt wird und welche dabei Daten verschont bleiben müssen. Egal, ob du von einem älteren oder anderen CFW-Pack zum blue pack NX wechseln möchtest - hier in* ***Anleitung Nr. 12 v2.0*** *findest du die notwendigen Schritte.*
