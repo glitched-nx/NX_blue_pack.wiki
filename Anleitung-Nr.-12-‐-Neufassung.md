@@ -53,12 +53,8 @@ Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zu
    - Ordner/Dateien, die sich zusätzlich auf der SD-Karte befinden, wie z.B. ```switchroot```, ```Android```, ```Lakka```, ```DBI```, ```RetroArch```, ```Roms```, ```Tinfoil```, ```TegraExplorer```, ```Themes``` etc., sind für das CFW-Upgrade nicht relevant und können/sollten auf der SD-Karte bleiben.
 
 5. Kehre anschließend zum Hauptverzeichnis der SD-Karte zurück.
-   
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-1_light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-1_dark.png">
-  <img alt="Beschreibung" src="https://github.com/DEIN-REPO-PFAD/DEIN-BILD_light.png">
-</picture>
+
+![blue-pack_wiki_guide_12_1](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12_pic_1.png)
 
 ---
 <div align="center">
@@ -74,11 +70,7 @@ Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zu
 2. Entpacke den gesamten Inhalt der Datei ```blue_pack_NX.zip``` in das Hauptverzeichnis der SD-Karte.
    - Es ist wichtig, alle Dateien vollständig und korrekt zu entpacken und zu ersetzen.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-2_light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12-2_dark.png">
-  <img alt="Beschreibung" src="https://github.com/DEIN-REPO-PFAD/DEIN-BILD_light.png">
-</picture>
+![blue-pack_wiki_guide_12_2](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12_pic_2.png)
 
 1. Die SD-Karte ist nun bereit und kann sicher vom PC entfernt werden.
    - Klicke dazu mit der rechten Maustaste auf das Switch-SD-Laufwerk.
@@ -134,6 +126,5 @@ Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen,
 ![NX blue pack - AIO CFW PACK](https://img.shields.io/github/v/release/glitched-nx/blue_pack_nx?style=for-the-badge&label=NX%20blue%20pack%20-%20AIO%20CFW%20PACK&labelColor=123ede&color=b3b9e8)&emsp;
 [![CFW - Homebrew - Modding Deutschland](https://img.shields.io/badge/CFW%20--%20Homebrew%20--%20Modding%20Deutschland-b3b9e8?style=for-the-badge&logo=facebook&logoColor=123ede)](https://facebook.com/groups/switchcfwde)
 
-***Created by glitched-nx***
-
 </div>
+
