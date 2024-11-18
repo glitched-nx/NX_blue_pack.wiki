@@ -2,20 +2,20 @@
 
 <div align="center">
 
-# Anleitung Nr. 12 - Neufassung
+## Punkt Nr.12 - Neufassung
 </div>
 
 ### - Upgrade oder Wechsel von einem anderen oder älteren CFW Setup.
 ### - Download und Update der Switch Firmware. 
 
-Willkommen zur ```Neufassung``` unserer ```Anleitung Nr. 12```. Diese Anleitung unterstützt dich Schritt für Schritt bei der Durchführung eines ```CFW - emuMMC```-Upgrades oder -Wechsels zu unserem neuesten ```NX blue pack - All in One CFW Pack```, um deine Switch-Konsole mittels der saubersten Methode auf den neuesten Stand zu bringen. Ganz egal, ob deine Konsole noch ein älteres CFW-emuMMC-Setup von uns hat oder ein CFW-Setup von dritten genutzt wurde.
+Willkommen zur ```Neufassung``` unserer ```Punkt Nr.12```. Diese Anleitung unterstützt dich Schritt für Schritt bei der Durchführung eines ```CFW - emuMMC```-Upgrades oder -Wechsels zu unserem neuesten ```NX blue pack - All in One CFW Pack```, um deine Switch-Konsole mittels der saubersten Methode auf den neuesten Stand zu bringen. Ganz egal, ob deine Konsole noch ein älteres CFW-emuMMC-Setup von uns hat oder ein CFW-Setup von dritten genutzt wurde.
 
-Die ```Neufassung``` ist umfassender als die bisherige Anleitung Nr. 12 und auf das aktuelle ```NX blue pack``` abgestimmt. Hier erfährst du, wie die SD-Karte richtig vorbereitet wird, welche alten CFW-Daten erhalten bleiben müssen und welche Daten gelöscht werden.
+Umfassender als die bisherige Punkt Nr.12 und auf das aktuelle ```NX blue pack``` abgestimmt. Hier erfährst du, wie die SD-Karte richtig vorbereitet wird, welche alten CFW-Daten erhalten bleiben müssen und welche Daten gelöscht werden.
 
 Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zum anschließenden Firmware-Update. Dieses kannst du ohne PC direkt an der Switch Konsole durchführen.
 
-### ```Hinweis:```
-- Anleitung Nr. 12 ist ```nicht``` für die Ersteinrichtung geeignet!
+### ```Hinweise:```
+- Punkt Nr.12 war und ist ```nicht``` für die Ersteinrichtung geeignet!
 
 - Eine mittels ```RCM/Payload``` oder ```ModChip``` gehackte Switch-Konsole ist Voraussetzung. Die Ersteinrichtung muss bereits abgeschlossen sein. Zudem sollte ```emuMMC``` entweder als ```RAW Partition``` oder als ```SD File``` eingerichtet sein, da unser NX blue pack darauf ausgelegt ist. Wenn diese Voraussetzungen erfüllt sind, ist diese Anleitung die richtige für dich.
 
@@ -100,14 +100,27 @@ Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zu
 
 Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen, öffne die Systemeinstellungen. Scrolle ganz nach unten zu ```Konsole``` und wähle dann rechts ```System-Update``` aus.
 
+---
+
+<div align="center" style="font-size: 1.5em;">
+  <img src="https://img.shields.io/github/v/release/THZoria/NX_Firmware?style=for-the-badge&label=Aktuelle%20Systemversion&labelColor=123ede&color=b3b9e8" alt="Aktuelle Systemversion" />
+  | 
+  <img src="https://img.shields.io/github/v/release/glitched-nx/atmosphere_blue?include_prereleases&style=for-the-badge&label=BLUE&labelColor=123ede&color=b3b9e8" alt="BLUE" />
+  | E
+  </p>
+</div>
 
 ---
 
 <div align="center">
 
-# ![Aktuelle Systemversion](https://img.shields.io/github/v/release/THZoria/NX_Firmware?style=for-the-badge&label=Aktuelle%20Systemversion&labelColor=123ede&color=b3b9e8) | ![BLUE](https://img.shields.io/github/v/release/glitched-nx/atmosphere_blue?include_prereleases&style=for-the-badge&label=BLUE&labelColor=123ede&color=b3b9e8)  | E
+![GitHub License](https://img.shields.io/github/license/Atmosphere-NX/Atmosphere?style=for-the-badge&labelColor=123ede&color=123ede)&emsp;
+[![NX blue pack - AIO CFW PACK](https://img.shields.io/github/v/release/glitched-nx/blue_pack_nx?style=for-the-badge&label=NX%20blue%20pack%20-%20AIO%20CFW%20PACK&labelColor=123ede&color=b3b9e8)](https://github.com/glitched-nx/blue_pack_NX/releases/latest)&emsp;
+[![NX blue pack DLs](https://img.shields.io/github/downloads/glitched-nx/blue_pack_nx/total?style=for-the-badge&label=NX%20blue%20pack%20Downloads&labelColor=123ede&color=b3b9e8)](https://github.com/glitched-nx/blue_pack_NX/releases/latest)
 
-![NX blue pack - AIO CFW PACK](https://img.shields.io/github/v/release/glitched-nx/blue_pack_nx?style=for-the-badge&label=NX%20blue%20pack%20-%20AIO%20CFW%20PACK&labelColor=123ede&color=b3b9e8)&emsp;
-[![CFW - Homebrew - Modding Deutschland](https://img.shields.io/badge/CFW%20--%20Homebrew%20--%20Modding%20Deutschland-b3b9e8?style=for-the-badge&logo=facebook&logoColor=123ede)](https://facebook.com/groups/switchcfwde)
+
+[![CFW - Homebrew - Modding Deutschland](https://img.shields.io/badge/CFW%20--%20Homebrew%20--%20Modding%20Deutschland-b3b9e8?style=for-the-badge&logo=facebook&logoColor=123ede)](https://facebook.com/groups/switchcfwde)&emsp;
+[![NX blue pack WIKI](https://img.shields.io/badge/NX%20blue%20pack%20WIKI-b3b9e8?style=for-the-badge&logo=facebook&logoColor=123ede)](https://github.com/glitched-nx/blue_pack_NX/wiki)
+
 
 </div>
