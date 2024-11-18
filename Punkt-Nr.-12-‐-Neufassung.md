@@ -8,19 +8,18 @@
 ### - Upgrade oder Wechsel von einem anderen oder älteren CFW Setup.
 ### - Download und Update der Switch Firmware. 
 
-Willkommen zur ```Neufassung``` unserer ```Punkt Nr.12```. Diese Anleitung unterstützt dich Schritt für Schritt bei der Durchführung eines ```CFW - emuMMC```-Upgrades oder -Wechsels zu unserem neuesten ```NX blue pack - All in One CFW Pack```, um deine Switch-Konsole mittels der saubersten Methode auf den neuesten Stand zu bringen. Ganz egal, ob deine Konsole noch ein älteres CFW-emuMMC-Setup von uns hat oder ein CFW-Setup von dritten genutzt wurde.
+Willkommen zur ```Neufassung``` unserer ```Punkt Nr. 12```. Diese Anleitung unterstützt dich Schritt für Schritt bei der Durchführung eines ```CFW - emuMMC```-Upgrades oder -Wechsels zu unserem neuesten ```NX blue pack - All in One CFW Pack```, um deine Switch-Konsole mittels der saubersten Methode auf den neuesten Stand zu bringen. Ganz egal, ob deine Konsole noch ein älteres CFW-emuMMC-Setup von uns hat oder ein CFW-Setup von Dritten genutzt wurde.
 
-Umfassender als die bisherige Punkt Nr.12 und auf das aktuelle ```NX blue pack``` abgestimmt. Hier erfährst du, wie die SD-Karte richtig vorbereitet wird, welche alten CFW-Daten erhalten bleiben müssen und welche Daten gelöscht werden.
+Umfassender als die bisherige Punkt Nr. 12 und auf das aktuelle ```NX blue pack``` abgestimmt. Hier erfährst du, wie die SD-Karte richtig vorbereitet wird, welche alten CFW-Daten erhalten bleiben müssen und welche Daten gelöscht werden.
 
 Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zum anschließenden Firmware-Update. Dieses kannst du ohne PC direkt an der Switch Konsole durchführen.
 
 ### ```Hinweise:```
-- Punkt Nr.12 war und ist ```nicht``` für die Ersteinrichtung geeignet!
-
-- Eine mittels ```RCM/Payload``` oder ```ModChip``` gehackte Switch-Konsole ist Voraussetzung. Die Ersteinrichtung muss bereits abgeschlossen sein. Zudem sollte ```emuMMC``` entweder als ```RAW Partition``` oder als ```SD File``` eingerichtet sein, da unser NX blue pack darauf ausgelegt ist. Wenn diese Voraussetzungen erfüllt sind, ist diese Anleitung die richtige für dich.
+- Punkt Nr. 12 war und ist ```nicht``` für die Ersteinrichtung geeignet!
+- Eine mittels ```RCM/Payload``` oder ```ModChip``` gehackte Switch-Konsole ist Voraussetzung. Die Ersteinrichtung muss bereits abgeschlossen sein. Zudem sollte ```emuMMC``` entweder als ```RAW Partition``` oder als ```SD File``` eingerichtet sein, da unser NX blue pack darauf ausgelegt ist. Wenn diese Voraussetzungen erfüllt sind, ist Punkt Nr. 12 die richtige für dich.
 
 ### ```Vorsicht:```
-- Formatiere die SD-Karte nicht. Dadurch würden alle deine Spielstände und installierten Spiele unwiderruflich gelöscht.
+- **Formatiere nicht die SD-Karte.** Dadurch werden alle Spieledaten, wie Spielstände und installierte Spiele unwiderruflich gelöscht.
 
 - **```Wenn du dieser Anleitung folgst, bleiben deine Spiele und Spielstände erhalten.```**
 
@@ -39,7 +38,7 @@ Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zu
    - ```Hellgrau markierte Ordner und Dateien werden gelöscht.```
    - ```Wichtig:``` Die Ordner ```emuMMC``` und ```Nintendo``` ```NICHT löschen!```
    - ```Lösche nur die Ordner und Dateien, die entsprechend markiert sind.```
-   - Dateien und Ordner die auf deiner SD-Karte sind , aber in den Abbildungen nicht zusehen sind, gehören nicht zur Grundstruktur des CFW-Setups, siehe dazu punkt 4.
+   - Dateien und Ordner, die auf deiner SD-Karte sind, aber in den Abbildungen nicht zu sehen sind, gehören nicht zur Grundstruktur des CFW-Setups. Lies dazu mehr im nächsten Punkt.
 
 4. Weiter geht's im Ordner ```switch```:
    - Lösche darin ebenfalls alles, was in der Abbildung hellgrau markiert ist. ```tinfoil```, ```linkalho``` und ```JKSV``` bleiben erhalten, da sie wichtige Daten wie Backups und Shop-Adressen enthalten.
@@ -57,21 +56,21 @@ Außerdem enthält die ```Neufassung``` jetzt einen detaillierteren Leitfaden zu
 1. Lade das neueste NX blue pack [hier](https://github.com/glitched-nx/blue_pack_NX/releases/latest) herunter.
 
 2. Entpacke den gesamten Inhalt der Datei ```blue_pack_NX.zip``` in das Hauptverzeichnis der SD-Karte.
-   - Es ist wichtig, alle Dateien vollständig und korrekt zu entpacken und zu ersetzen.
+   - Es ist wichtig, alle Dateien vollständig und korrekt zu entpacken und gegebenenfalls zu ersetzen.
 
 ![blue-pack_wiki_guide_12_2](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12_pic_2.png)
 
-1. Die SD-Karte ist nun bereit und kann sicher vom PC entfernt werden.
+3. Die SD-Karte ist nun bereit und kann sicher vom PC entfernt werden.
    - Klicke dazu mit der rechten Maustaste auf das Switch-SD-Laufwerk.
    - Wähle "Auswerfen" aus dem Kontextmenü.
    - Entferne das USB-Kabel erst nach dem sicheren Auswerfen.
 
-2. Wechsle in Hekate zurück zum ```Home```-Bildschirm und führe einen ```Reload``` durch, indem du den ```Reload```-Button unten im Hekate-Homescreen berührst und bestätigst.
+4. Wechsle in Hekate zurück zum ```Home```-Bildschirm und führe einen ```Reload``` durch, indem du den ```Reload```-Button unten im Hekate-Homescreen berührst und bestätigst.
    - Der Arbeitsspeicher wird durch den Reload mit den neuen Daten der SD-Karte geladen und Hekate wird neu gestartet.
    - Nach dem Reload muss die Uhrzeit in Hekate neu eingestellt werden.
 
-3. Starte von Hekate Home aus ins Launch-Menü und wähle den Button ```atmosphere blue emu``` um in die CFW zu starten.
-   - Achte darauf, dass die Systemuhrzeit korrekt eingestellt ist. Falls dies nicht der Fall ist, kannst du sie im Homebrew-Menü mit der App ```SwitchTime``` korrigieren. Starte die App und drücke nacheinander ```Y``` -> ```A``` -> ```+```, bei aktiver Internetverbindung.
+5. Starte von Hekate Home aus ins Launch-Menü und wähle den Button ```atmosphere blue emu```, um in die CFW zu starten.
+   - Achte darauf, dass die Systemuhrzeit korrekt eingestellt ist. Falls dies nicht der Fall ist, kannst du sie im Homebrew-Menü mit der App ```SwitchTime``` korrigieren. Starte die App und drücke nacheinander ```Y``` -> ```A``` -> ```+``` bei aktiver Internetverbindung.
    - Hinweis: Stelle die Uhrzeit nicht manuell ein, da Tinfoil sonst den Download verweigert, weil die Uhrzeit falsch ist.
 
 ---
@@ -105,7 +104,7 @@ Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen,
 <div align="center" style="font-size: 1.5em;">
   <img src="https://img.shields.io/github/v/release/THZoria/NX_Firmware?style=for-the-badge&label=Aktuelle%20Systemversion&labelColor=123ede&color=b3b9e8" alt="Aktuelle Systemversion" />
   | 
-  <img src="https://img.shields.io/github/v/release/glitched-nx/atmosphere_blue?include_prereleases&style=for-the-badge&label=BLUE&labelColor=123ede&color=b3b9e8" alt="BLUE" />
+  <img src="https://img.shields.io/github/v/release/glitched-nx/atmo_blue?include_prereleases&style=for-the-badge&label=BLUE&labelColor=123ede&color=b3b9e8" alt="BLUE" />
   | E
   </p>
 </div>
