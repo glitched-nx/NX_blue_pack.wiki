@@ -174,7 +174,7 @@ Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen,
 </div>
 
 - Du hast Fragen, Probleme oder möchtest anderen Mitgliedern deine Hilfe zu den Themen CFW - Homebrew - Modding anbieten? Tritt unseren Communities bei, um unter anderem Hilfe für das NX blue pack - AIO CFW PACK zu erhalten.
-- Tritt bei unter folgende `Buttons`:
+- Klicke auf die folgenden `Shields` um beizutreten:
 
 <div align="center">
 
