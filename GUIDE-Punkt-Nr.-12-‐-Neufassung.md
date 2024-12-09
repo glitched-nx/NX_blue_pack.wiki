@@ -74,7 +74,7 @@
 
 <div align="center">
 
-### **`NX blue pack - AIO CFW PACK** - Herunterladen und Entpacken`**
+### **`NX blue pack - AIO CFW PACK - Herunterladen und Entpacken`**
 
 </div>
 
