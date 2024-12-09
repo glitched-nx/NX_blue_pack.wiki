@@ -7,7 +7,7 @@
 
 </div>
 
-### **Im Guide enthalten:**
+### **`Im Guide enthalten:`**
 
 - **Bereinigen der Switch SD-Karte von alten CFW-Dateien**
 - **Herunterladen und Entpacken des `NX blue pack - AIO CFW PACK`**
@@ -17,7 +17,7 @@
 
 ---
 
-### **Berücksichtige im folgende Hinweise:**
+### **`Berücksichtige folgende Hinweise:`**
 
 - Dieser Guide ist **NICHT** für die `Ersteinrichtung` geeignet.
 
@@ -38,7 +38,7 @@
 
 <div align="center">
 
-### **SD-Karte vorbereiten und bereinigen**
+### **`SD-Karte vorbereiten und bereinigen`**
 
 </div>
 
@@ -52,7 +52,7 @@
 1. Auf deinem PC sollte nun ein Laufwerk mit dem Namen ```SWITCH SD``` erscheinen. 
    - Öffne dieses Laufwerk und positioniere das Fenster so, dass du den gesamten Inhalt im Blick hast.
 
-#### **Allgemeiner Hinweis:**
+#### **`Beachte:`**
    - **Falls Windows beim Einhängen bzw. Anschließen der Switch-SD-Karte eine Fehlermeldung ausgibt und eine Formatierung empfiehlt, führe diese auf KEINEN FALL durch!**
 
 1. Die ```Abbildungen``` unten zeigen den Inhalt der Switch SD-Karte vor und nach dem Bereinigen:
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-### **NX blue pack - AIO CFW PACK** - Herunterladen und Entpacken
+### **`NX blue pack - AIO CFW PACK** - Herunterladen und Entpacken`**
 
 </div>
 
@@ -102,7 +102,7 @@
 
 <div align="center">
 
-### **NX - Firmware über die Switch-Konsole herunterladen**
+### **`NX - Firmware über die Switch-Konsole herunterladen`**
 
 </div>
 
@@ -134,7 +134,7 @@
 
 <div align="center">
 
-### Up- oder Downgrade mit Daybreak Quick
+### **`Up- oder Downgrade mit Daybreak Quick`**
 
 </div>
 
@@ -150,7 +150,7 @@
 
 <div align="center">
 
-### Glückwunsch, du hast das Upgrade erfolgreich durchgeführt!
+### **`Glückwunsch, du hast das Upgrade erfolgreich durchgeführt!`**
 
 </div>
 
