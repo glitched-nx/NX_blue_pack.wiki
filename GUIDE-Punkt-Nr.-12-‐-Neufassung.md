@@ -2,8 +2,8 @@
 
 <div align="center">
 
-## **GUIDE Punkt Nr. 12 - Neufassung**
-### **Upgrade/Wechsel eines bestehenden CFW-Setup + emuMMC zum `NX blue pack - AIO CFW PACK`**
+## **`GUIDE Punkt Nr. 12 - Neufassung`**
+### **`Upgrade/Wechsel von einem bestehenden CFW-Setup + emuMMC zum NX blue pack - AIO CFW PACK`**
 
 </div>
 
@@ -49,24 +49,24 @@
    - Navigiere dazu im Hekate-Menü zu ```Tools```, wähle ```USB Tools``` und dann ```SD Card```, um die Funktion zu aktivieren.
      - Alternativ kannst du die Switch auch ganz ausschalten, die SD-Karte aus der Konsole herausnehmen und mit einem SD-Kartenleser am PC auf die SD-Karte zugreifen und sie bearbeiten.
 
-1. Auf deinem PC sollte nun ein Laufwerk mit dem Namen ```SWITCH SD``` erscheinen. 
+2. Auf deinem PC sollte nun ein Laufwerk mit dem Namen ```SWITCH SD``` erscheinen. 
    - Öffne dieses Laufwerk und positioniere das Fenster so, dass du den gesamten Inhalt im Blick hast.
 
 #### **`Beachte:`**
    - **Falls Windows beim Einhängen bzw. Anschließen der Switch-SD-Karte eine Fehlermeldung ausgibt und eine Formatierung empfiehlt, führe diese auf KEINEN FALL durch!**
 
-1. Die ```Abbildungen``` unten zeigen den Inhalt der Switch SD-Karte vor und nach dem Bereinigen:
+3. Die ```Abbildungen``` unten zeigen den Inhalt der Switch SD-Karte vor und nach dem Bereinigen:
    - ```Hellgrau markierte Ordner und Dateien werden gelöscht.```
    - ```Wichtig:``` Die Ordner ```emuMMC``` und ```Nintendo``` ```NICHT löschen!```
    - ```Lösche nur die Ordner und Dateien, die entsprechend markiert sind.```
    - Dateien und Ordner, die auf deiner SD-Karte sind, aber in den Abbildungen nicht zu sehen sind, gehören nicht zur Grundstruktur des CFW-Setups. Lies dazu mehr im nächsten Punkt.
 
-2. Weiter geht's im Ordner ```switch```:
+4. Weiter geht's im Ordner ```switch```:
    - Lösche darin ebenfalls alles, was in der Abbildung hellgrau markiert ist. ```tinfoil```, ```linkalho``` und ```JKSV``` bleiben erhalten, da sie wichtige Daten wie Backups und Shop-Adressen enthalten.
 
    - Ordner/Dateien, die sich zusätzlich auf der SD-Karte befinden, wie z.B. ```switchroot```, ```Android```, ```Lakka```, ```DBI```, ```RetroArch```, ```Roms```, ```Tinfoil```, ```TegraExplorer```, ```Themes``` etc., sind für das CFW-Upgrade nicht relevant und können/sollten auf der SD-Karte bleiben.
 
-3. Kehre anschließend zum Hauptverzeichnis der SD-Karte zurück.
+5. Kehre anschließend zum Hauptverzeichnis der SD-Karte zurück.
 
 ![blue-pack_wiki_guide_12_1](https://github.com/glitched-nx/blue_pack_NX/raw/blue_pack/blue_pack_NX_wiki/pics/guide_12_pic_1.png)
 
