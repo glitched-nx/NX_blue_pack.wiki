@@ -2,7 +2,7 @@
 
 <div align="center">
 
-## **GUIDE - Neufassung - Punkt Nr. 12**
+## **GUIDE Punkt Nr. 12 - Neufassung**
 ### **Upgrade/Wechsel eines bestehenden CFW-Setup + emuMMC zum `NX blue pack - AIO CFW PACK`**
 
 </div>
