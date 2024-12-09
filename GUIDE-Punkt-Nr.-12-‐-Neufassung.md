@@ -166,24 +166,6 @@ Um die aktuelle Version deiner System- oder Atmosphere-Software zu überprüfen,
 </div>
 
 ---
-
-<div align="center">
-
-### **Hilfe & Support**
-
-</div>
-
-- Du hast Fragen, Probleme oder möchtest anderen Mitgliedern deine Hilfe zu den Themen CFW - Homebrew - Modding anbieten? Tritt unseren Communities bei, um unter anderem Hilfe für das NX blue pack - AIO CFW PACK zu erhalten.
-- Klicke auf die folgenden `Shields` um beizutreten:
-
-<div align="center">
-
-[![CFW - Homebrew - Modding Deutschland](https://img.shields.io/badge/CFW%20--%20Homebrew%20--%20Modding%20Deutschland-b3b9e8?style=for-the-badge&logo=facebook&logoColor=123ede)](https://facebook.com/groups/switchcfwde)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-[![Niklas Discord Server](https://img.shields.io/badge/Niklas%20Discord%20Server-b3b9e8?style=for-the-badge&logo=discord&logoColor=123ede)](https://discord.gg/niklas-discord-server-733728731432091648)
-
-</div>
-
----
 ---
 ---
 
