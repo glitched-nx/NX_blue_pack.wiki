@@ -1,11 +1,9 @@
 ### `Gut zu wissen!`
 
-### **Der emuMMC - `emulated NAND`**
-
-Ein emuMMC ermöglicht eine saubere Trennung zwischen der offiziellen Firmware (OFW) und der Custom Firmware (CFW). Dieses Verfahren ist essenziell, um die beiden Systeme voneinander zu isolieren und somit die Sicherheit und Flexibilität der Konsole zu gewährleisten.
+### **emuMMC - `emulated NAND`**
 
 ### Was ist emuMMC?  
-Der emuMMC ist eine exakte Kopie des internen Speichers der Konsole (sysMMC), auch NAND genannt, die auf eine Partition der SD-Karte geschrieben wird. Sobald der emuMMC aktiviert ist, läuft die Konsole vollständig von dieser kopierten Umgebung auf der SD-Karte, anstatt den internen Speicher zu nutzen. Dadurch wird sichergestellt, dass alle Änderungen, Installationen oder Eingriffe im Rahmen der CFW ausschließlich im emuMMC stattfinden und der sysMMC unverändert bleibt.
+emuMMC ist eine exakte Kopie des internen Speichers der Konsole (sysMMC), auch NAND genannt, die auf eine Partition der SD-Karte geschrieben wird. Sobald der emuMMC aktiviert ist, läuft die Konsole vollständig von dieser kopierten Umgebung auf der SD-Karte, anstatt den internen Speicher zu nutzen. Dadurch wird sichergestellt, dass alle Änderungen, Installationen oder Eingriffe im Rahmen der CFW ausschließlich im emuMMC stattfinden und der sysMMC unverändert bleibt.
 
 ### Warum ist die Einrichtung von emuMMC wichtig?  
 Die Einrichtung eines emuMMC bietet mehrere entscheidende Vorteile:  
