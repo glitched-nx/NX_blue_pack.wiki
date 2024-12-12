@@ -1,5 +1,3 @@
-### `Gut zu wissen!`
-
 ### **emuMMC - `emulated NAND`**
 
 ### Was ist emuMMC?  
